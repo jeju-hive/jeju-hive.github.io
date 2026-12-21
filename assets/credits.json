@@ -1,0 +1,231 @@
+{
+ "note": "더 하이브 인 제주 공식 네이버 플레이스·네이버 예약 사업장/객실 사진을 내려받아 웹용으로 크기만 조정한 파일입니다.",
+ "collected_at": "2026-12-21 (KST)",
+ "sources": [
+  "https://m.place.naver.com/accommodation/2014245996/home",
+  "https://m.place.naver.com/accommodation/2014245996/photo?filterType=%EC%97%85%EC%B2%B4",
+  "https://m.booking.naver.com/booking/3/bizes/1617078",
+  "https://blog.naver.com/jeju_hive"
+ ],
+ "files": {
+  "hero-exterior.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_151/17737418826116HRN1_JPEG/7479.jpg",
+   "width": 1920,
+   "height": 1260
+  },
+  "exterior-drone.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_233/1773812608208qzkpS_JPEG/DJI_0704-%C7%D5%BC%BA.jpg",
+   "width": 1600,
+   "height": 1065
+  },
+  "exterior-jacuzzi.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260417_49/1776389948192pq22K_JPEG/KakaoTalk_20260409_110755817_02.jpg",
+   "width": 1600,
+   "height": 1066
+  },
+  "exterior-jacuzzi-2.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_58/1773812229456Xs0li_JPEG/DSC01204-%C6%ED%C1%FD.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "exterior-jacuzzi-3.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_294/1773811832066ku1gO_JPEG/DSC00945-%C6%ED%C1%FD.jpg",
+   "width": 1334,
+   "height": 1334
+  },
+  "living-warm.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260529_149/1780017441898GaXLk_JPEG/%B4%F5%C7%CF%C0%CC%BA%EA1.jpg",
+   "width": 1400,
+   "height": 1866
+  },
+  "living-wide.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_240/1773741883072c62TD_JPEG/7490.jpg",
+   "width": 1400,
+   "height": 1031
+  },
+  "kitchen-dining.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_213/1773741883019TMfQY_JPEG/7495.jpg",
+   "width": 1400,
+   "height": 1007
+  },
+  "kitchen-2.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_147/1773812500835bod01_JPEG/DSC00571-%C6%ED%C1%FD-%C6%ED%C1%FD.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "bedroom-view.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_173/1773741883152DsahE_JPEG/7484.jpg",
+   "width": 1400,
+   "height": 1049
+  },
+  "bedroom-sun.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_153/1773812477647QWEfB_JPEG/DSC00618-%C6%ED%C1%FD.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "jacuzzi-indoor.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_249/1773812346469NX2em_JPEG/DSC00170-%C6%ED%C1%FD.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "jacuzzi-indoor-2.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260529_137/1780017618997JAd0x_JPEG/3.jpg",
+   "width": 1400,
+   "height": 1866
+  },
+  "amenities.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260318_269/1773812263771B1SBU_JPEG/DSC00686.jpg",
+   "width": 1161,
+   "height": 1161
+  },
+  "bathroom-robes.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_150/1773741888405NGcBN_JPEG/7486.jpg",
+   "width": 1200,
+   "height": 942
+  },
+  "lifestyle-drinks.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260417_74/17763899478851sUkb_JPEG/KakaoTalk_20260409_110755817_09.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "lifestyle-reading.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260417_86/1776389948942Oo9id_JPEG/KakaoTalk_20260409_110755817_14.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-f-1.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_13/1773808761045SqNNj_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-f-2.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_149/1773808635364AdWtR_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-f-3.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_137/17761603173203dFCO_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1053
+  },
+  "room-f-4.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_271/1773808641307Frz8B_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-f-5.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_258/1776160324991s0QI4_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1006
+  },
+  "room-f-6.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_278/1776160322103PQWn9_JPEG/image.jpg",
+   "width": 1200,
+   "height": 942
+  },
+  "room-c1-1.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_259/1773809664246c8yLy_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-c1-2.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_293/1776160454644Mnf2F_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1049
+  },
+  "room-c1-3.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_111/17738095122925SJx9_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-c1-4.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_176/1776160457935RbTuC_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1049
+  },
+  "room-c1-5.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_204/17761604596994ccx9_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c1-6.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_258/1776160455720nrJ9j_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c2-1.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_15/1776160595363SXEUa_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c2-2.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_7/17761605929190MTjC_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1177
+  },
+  "room-c2-3.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_225/1776160589414Hgxas_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c2-4.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_245/1776160597532TGSUj_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c2-5.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_51/17761605986117dG4b_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-c2-6.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_164/1776160596418eG42Y_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-s-1.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_225/1776160037605xIGof_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-s-2.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260403_167/1775206272245rlKjw_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-s-3.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_225/1773810286656Id3x4_JPEG/image.jpg",
+   "width": 1400,
+   "height": 932
+  },
+  "room-s-4.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_18/1776160040575WDXOE_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "room-s-5.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_259/1776160039158D7Wej_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1049
+  },
+  "room-s-6.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260318_198/1773810061763MyJlP_JPEG/image.jpg",
+   "width": 1400,
+   "height": 933
+  },
+  "room-s-7.jpg": {
+   "source_url": "https://naverbooking-phinf.pstatic.net/20260414_143/1776160043054Fzwwy_JPEG/image.jpg",
+   "width": 1400,
+   "height": 1050
+  },
+  "og-image.jpg": {
+   "source_url": "https://ldb-phinf.pstatic.net/20260317_151/17737418826116HRN1_JPEG/7479.jpg",
+   "width": 1200,
+   "height": 630,
+   "note": "hero-exterior.jpg에서 1200x630으로 크롭"
+  },
+  "favicon.svg": {
+   "note": "자체 제작 SVG"
+  }
+ }
+}
