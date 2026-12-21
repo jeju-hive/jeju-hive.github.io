@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>더 하이브 인 제주 | The Hive in Jeju — 제주 서쪽 프라이빗 자쿠지 스테이</title>
-  <meta name="description" content="제주 서귀포시 대정읍, 전 객실 약 3m 프라이빗 자쿠지를 갖춘 프라이빗 스테이 더 하이브 인 제주. 객실 C1·C2·F·S 소개와 네이버 톡톡·카카오톡·전화 예약 문의.">
+  <meta name="description" content="제주 서귀포시 대정읍, 전 객실 약 3m 프라이빗 자쿠지를 갖춘 프라이빗 스테이 더 하이브 인 제주. 객실 C1·C2·F·S 소개와 네이버 예약 바로가기, 네이버 톡톡·전화 문의.">
   <meta name="theme-color" content="#2b2724">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
@@ -348,81 +348,35 @@
 
     /* ---------- reservation ---------- */
     .reserve{background:var(--sand); position:relative}
-    .reserve-card{background:var(--ivory-2); border:1px solid var(--line); border-radius:4px; box-shadow:var(--shadow-md); overflow:hidden; display:grid; grid-template-columns:minmax(0,1.42fr) minmax(0,.78fr)}
-    .reserve-form-wrap{padding:clamp(24px, 3.6vw, 46px)}
-    .reserve-aside{background:var(--charcoal); color:var(--ivory); padding:clamp(24px, 3.2vw, 40px); display:flex; flex-direction:column; gap:22px}
-    .reserve-aside h3{font-family:var(--serif); font-weight:500; font-size:22px; line-height:1.4}
-    .reserve-aside p{font-size:13.5px; color:rgba(247,243,236,.72); line-height:1.75}
-    .aside-steps{display:grid; gap:14px; counter-reset:step}
-    .aside-steps li{display:grid; grid-template-columns:26px 1fr; gap:12px; font-size:13.5px; line-height:1.65; color:rgba(247,243,236,.82); counter-increment:step}
-    .aside-steps li::before{content:counter(step); font-family:var(--display); font-size:19px; font-weight:600; color:var(--brass); line-height:1.2}
-    .aside-steps strong{display:block; color:#fff; font-weight:600; font-size:14px}
-    .aside-contact{display:grid; gap:9px; margin-top:auto}
-    .aside-note{font-size:12px; line-height:1.65; color:rgba(247,243,236,.55); border-top:1px solid rgba(247,243,236,.16); padding-top:16px}
-    .aside-note a{text-decoration:underline; text-underline-offset:3px; color:rgba(247,243,236,.85)}
+    .reserve-card{background:var(--ivory-2); border:1px solid var(--line); border-radius:4px; box-shadow:var(--shadow-md); overflow:hidden; display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)}
+    .reserve-main{background:var(--charcoal); color:var(--ivory); padding:clamp(26px, 3.4vw, 46px); display:flex; flex-direction:column}
+    .reserve-main .eyebrow{color:var(--sage-2)}
+    .reserve-main .eyebrow::before{background:var(--sage-2)}
+    .reserve-main h3{font-family:var(--serif); font-weight:500; font-size:clamp(1.5rem, 2.2vw, 2rem); line-height:1.4; letter-spacing:-.02em; margin-top:12px; color:var(--ivory)}
+    .reserve-desc{margin-top:12px; font-size:14.5px; line-height:1.75; color:rgba(247,243,236,.74)}
+    .reserve-main-cta{margin-top:26px}
+    .reserve-main-cta .btn{width:100%; padding:16px 22px; font-size:16px}
+    .reserve-perks{margin-top:24px; padding-top:20px; border-top:1px solid rgba(247,243,236,.16); display:grid; gap:10px}
+    .reserve-perks li{position:relative; padding-left:16px; font-size:13.5px; line-height:1.65; color:rgba(247,243,236,.78)}
+    .reserve-perks li::before{content:""; position:absolute; left:0; top:.7em; width:5px; height:5px; border-radius:50%; background:var(--brass)}
+    .reserve-perks strong{color:#fff; font-weight:600}
 
-    .form-intro{padding-bottom:20px; border-bottom:1px solid var(--line); margin-bottom:22px}
-    .form-intro h3{font-family:var(--serif); font-weight:500; font-size:clamp(1.4rem, 2vw, 1.8rem); letter-spacing:-.02em; margin-top:8px}
-    .form-intro p{font-size:14px; color:var(--muted); margin-top:8px; line-height:1.7}
-    .form-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 16px}
-    .field{display:flex; flex-direction:column; gap:6px; min-width:0}
-    .field.full{grid-column:1 / -1}
-    .field label, .field .label{font-size:13px; font-weight:600; letter-spacing:-.01em; color:var(--charcoal-2); display:flex; align-items:baseline; justify-content:space-between; gap:8px}
-    .field label small, .field .label small{font-weight:400; color:var(--muted); font-size:11.5px}
-    .field .req{color:var(--brass); margin-left:2px}
-    .field input[type="text"], .field input[type="tel"], .field input[type="number"], .field input[type="date"], .field select, .field textarea{
-      width:100%; min-height:46px; padding:11px 13px;
-      background:#fff; border:1px solid var(--line-strong); border-radius:2px;
-      font-size:15px; line-height:1.4; color:var(--ink);
-      transition:border-color .2s, box-shadow .2s;
-      appearance:none; -webkit-appearance:none;
-    }
-    .field textarea{min-height:104px; resize:vertical}
-    .field select{
-      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232b2724' stroke-width='1.5'/%3E%3C/svg%3E");
-      background-repeat:no-repeat; background-position:right 14px center; padding-right:38px;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--sage); box-shadow:0 0 0 3px rgba(102,117,90,.16)}
-    .field input.invalid, .field select.invalid, .field textarea.invalid{border-color:var(--danger); box-shadow:0 0 0 3px rgba(163,68,47,.12)}
-    .field input::placeholder, .field textarea::placeholder{color:#a39a8f}
-    .field-hint{font-size:11.5px; color:var(--muted); line-height:1.55}
-    .count-row{display:grid; grid-template-columns:1fr 1fr; gap:16px}
-    .count-row .field label{justify-content:flex-start}
+    .reserve-side{padding:clamp(24px, 3.2vw, 40px); display:flex; flex-direction:column}
+    .reserve-side h3{font-family:var(--serif); font-weight:500; font-size:clamp(1.3rem, 1.8vw, 1.55rem); letter-spacing:-.02em; margin-top:8px}
+    .reserve-room-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:20px}
+    .reserve-room{display:flex; flex-direction:column; gap:5px; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:3px; transition:border-color .2s ease, box-shadow .2s ease, transform .2s ease}
+    .reserve-room:hover{border-color:var(--ink); box-shadow:var(--shadow-sm); transform:translateY(-2px)}
+    .reserve-room .rr-top{display:flex; align-items:baseline; justify-content:space-between; gap:10px}
+    .reserve-room .rr-code{font-family:var(--serif); font-weight:600; font-size:18px; letter-spacing:-.01em; color:var(--ink)}
+    .reserve-room .rr-go{font-size:12px; font-weight:600; color:var(--sage); white-space:nowrap}
+    .reserve-room .rr-type{font-size:12.5px; line-height:1.55; color:var(--charcoal-2)}
+    .reserve-room .rr-price{margin-top:6px; padding-top:9px; border-top:1px solid var(--line); font-family:var(--display); font-weight:600; font-size:17px; color:var(--ink)}
+    .reserve-room .rr-price small{font-family:var(--sans); font-weight:400; font-size:11.5px; color:var(--muted); margin-left:5px}
+    .reserve-contact{margin-top:auto; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px}
+    .reserve-side .reserve-contact{margin-top:22px}
+    .reserve-contact p{flex:1 1 100%; font-size:13px; color:var(--muted)}
+    .reserve-note{margin-top:16px; font-size:12px; line-height:1.65; color:var(--muted)}
 
-    .chips{display:flex; flex-wrap:wrap; gap:7px; margin-top:2px}
-    .chip{border:1px solid var(--line-strong); background:#fff; border-radius:999px; padding:7px 12px; font-size:12.5px; color:var(--charcoal-2); transition:background .2s, color .2s, border-color .2s}
-    .chip:hover{background:var(--sand)}
-    .chip.selected{background:var(--sage); border-color:var(--sage); color:#fff}
-
-    .estimate{margin-top:18px; background:var(--sand); border-radius:3px; padding:16px 18px; font-size:13.5px; color:var(--charcoal-2); line-height:1.65}
-    .estimate .est-head{display:flex; justify-content:space-between; gap:12px; align-items:baseline; font-weight:600; font-size:13px; letter-spacing:.02em; color:var(--muted)}
-    .estimate .est-main{margin-top:4px; font-family:var(--serif); font-size:20px; font-weight:600; color:var(--ink); line-height:1.4}
-    .estimate .est-break{margin-top:4px; font-size:12.5px; color:var(--muted)}
-    .estimate .est-note{margin-top:8px; font-size:11.5px; color:var(--muted); line-height:1.55}
-
-    .form-error{margin-top:16px; background:#fbeee9; border:1px solid rgba(163,68,47,.32); color:#7e3324; border-radius:3px; padding:12px 14px; font-size:13.5px; font-weight:500}
-    .form-actions{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:20px}
-    .form-actions .spacer{flex:1}
-    .form-privacy{font-size:11.5px; color:var(--muted); line-height:1.6; margin-top:10px}
-
-    /* result */
-    .result{margin-top:26px; padding-top:26px; border-top:1px solid var(--line)}
-    .result-head{display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; justify-content:space-between; margin-bottom:12px}
-    .result-head h4{font-family:var(--serif); font-weight:500; font-size:20px; letter-spacing:-.02em; display:flex; align-items:center; gap:10px}
-    .result-head h4 .ok-dot{width:24px; height:24px; border-radius:50%; background:var(--sage); color:#fff; display:grid; place-items:center; flex:none}
-    .result-head h4 .ok-dot svg{width:13px; height:13px}
-    .result-sub{font-size:13px; color:var(--muted); line-height:1.6}
-    .inquiry-box{
-      width:100%; min-height:300px; resize:vertical; background:var(--ivory); border:1px dashed var(--line-strong); border-radius:3px;
-      padding:16px 16px; font-family:var(--sans); font-size:14px; line-height:1.75; color:var(--ink); white-space:pre-wrap;
-    }
-    .inquiry-box:focus{outline:none; border-color:var(--sage); box-shadow:0 0 0 3px rgba(102,117,90,.14)}
-    .result-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
-    .copy-hint{font-size:12px; color:var(--muted); margin-top:8px; min-height:18px}
-    .kakao-line{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:14px; padding:10px 12px; background:var(--ivory); border:1px solid var(--line); border-radius:3px; font-size:13px; color:var(--charcoal-2)}
-    .kakao-line .kakao-id{font-weight:700; letter-spacing:.01em; color:#3a2f00; background:#f6e14a; padding:3px 9px; border-radius:3px}
-    .result-notice{margin-top:14px; background:#fff; border:1px solid var(--line); border-left:3px solid var(--brass); padding:12px 14px; font-size:12.5px; line-height:1.7; color:var(--muted); border-radius:2px}
-    .result-notice strong{color:var(--ink)}
 
     /* ---------- footer ---------- */
     .site-footer{background:var(--charcoal); color:rgba(247,243,236,.72); padding:clamp(48px, 6vw, 76px) 0 26px; font-size:13.5px; line-height:1.75}
@@ -448,8 +402,8 @@
     .mobile-bar a{display:flex; align-items:center; justify-content:center; gap:6px; min-height:46px; border-radius:2px; font-size:13.5px; font-weight:600}
     .mobile-bar svg{width:16px; height:16px}
     .mobile-bar .m-talk{background:#03c75a; color:#fff}
-    .mobile-bar .m-call{background:var(--charcoal); color:var(--ivory)}
-    .mobile-bar .m-reserve{background:var(--sand); color:var(--ink); border:1px solid var(--line-strong)}
+    .mobile-bar .m-call{background:var(--sand); color:var(--ink); border:1px solid var(--line-strong)}
+    .mobile-bar .m-reserve{background:var(--charcoal); color:var(--ivory)}
 
     /* ---------- lightbox ---------- */
     .lightbox{position:fixed; inset:0; z-index:150; display:flex; align-items:center; justify-content:center; padding:clamp(12px, 3vw, 40px); background:rgba(18,16,14,.94); opacity:0; visibility:hidden; transition:opacity .25s ease, visibility .25s}
@@ -487,7 +441,6 @@
       .jacuzzi-media{max-width:620px}
       .location-grid{grid-template-columns:1fr}
       .reserve-card{grid-template-columns:1fr}
-      .reserve-aside{order:-1}
       .footer-grid{grid-template-columns:1fr 1fr}
       .mobile-bar{display:grid}
       body{padding-bottom:calc(62px + env(safe-area-inset-bottom, 0px))}
@@ -522,12 +475,10 @@
       .gallery-grid{grid-auto-rows:128px; gap:7px}
       .gallery-item.span-2x2{grid-column:span 2; grid-row:span 2}
       .distance-list{grid-template-columns:1fr}
-      .form-grid{grid-template-columns:1fr}
-      .count-row{grid-template-columns:1fr 1fr}
+      .reserve-room-grid{grid-template-columns:1fr}
       .guide-list .g-label{flex:0 0 96px}
       .footer-grid{grid-template-columns:1fr}
       .footer-bottom{flex-direction:column}
-      .result-actions .btn{flex:1 1 auto}
       .lb-prev{left:6px} .lb-next{right:6px}
       .lb-btn{width:40px; height:40px}
       .mobile-bar a{font-size:13px}
@@ -580,7 +531,7 @@
   <div class="promo-bar" role="note" aria-label="진행 중인 프로모션 안내">
     <div class="container">
       <span><strong>전 객실 5만원 할인 쿠폰</strong><span class="dot"></span><strong>2박 이상 10% 중복 할인</strong> <span style="opacity:.7">(네이버 예약 기준)</span></span>
-      <a href="tel:0507-1361-3346">예약 문의 0507-1361-3346</a>
+      <a href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
     </div>
   </div>
 
@@ -608,11 +559,11 @@
         <a href="#jacuzzi">자쿠지</a>
         <a href="#gallery">갤러리</a>
         <a href="#info">위치·이용안내</a>
-        <a href="#reserve">예약문의</a>
+        <a href="#reserve">예약</a>
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary header-cta" href="#reserve">예약 문의</a>
+        <a class="btn btn-primary header-cta" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">네이버 예약 ↗</a>
         <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -627,9 +578,9 @@
       <a href="#jacuzzi">자쿠지 <span aria-hidden="true">→</span></a>
       <a href="#gallery">갤러리 <span aria-hidden="true">→</span></a>
       <a href="#info">위치·이용안내 <span aria-hidden="true">→</span></a>
-      <a href="#reserve">예약문의 <span aria-hidden="true">→</span></a>
+      <a href="#reserve">예약 <span aria-hidden="true">→</span></a>
       <div class="mobile-nav-cta">
-        <a class="btn btn-primary" href="#reserve">예약 문의하기</a>
+        <a class="btn btn-primary" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
         <a class="btn btn-outline" href="tel:0507-1361-3346">전화 0507-1361-3346</a>
       </div>
     </div>
@@ -646,11 +597,11 @@
           <p class="hero-kr">더 하이브 인 제주</p>
           <p class="hero-lead">제주 서쪽 대정읍, 자연 속에 조용히 스며든 프라이빗 스테이.<br>전 객실 약 3m 자쿠지와 겹치지 않는 동선으로, 오롯이 나만을 위한 시간을 경험해 보세요.</p>
           <div class="hero-actions">
-            <a class="btn btn-light" href="#reserve">
+            <a class="btn btn-light" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>
-              예약 문의하기
+              네이버 예약하기 ↗
             </a>
-            <a class="btn btn-ghost-light" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener">
+            <a class="btn btn-ghost-light" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.8A8 8 0 1 1 21 12z"/></svg>
               네이버 톡톡 문의
             </a>
@@ -789,8 +740,7 @@
                 <li>퀸 침대</li><li>TV</li><li>에어컨</li><li>인덕션</li><li>전자레인지</li><li>냉장고</li><li>전기밥솥</li><li>전기포트</li><li>조리도구·식기·와인잔</li><li>샴푸·트리트먼트·바디워시</li><li>수건·핸드타올·극세사 타올</li><li>Wi-Fi</li>
               </ul>
               <div class="room-cta">
-                <button class="btn btn-primary" type="button" data-room-select="C1">객실 C1로 예약 문의</button>
-                <a class="btn btn-outline" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520886" target="_blank" rel="noopener">네이버 예약 ↗</a>
+                <a class="btn btn-primary" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520886" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
               </div>
               <p class="room-note">기준 인원 초과 시 추가요금 없음 · 침구 추가 1세트 20,000원 · 요금은 시즌·프로모션에 따라 달라질 수 있습니다.</p>
             </div>
@@ -833,8 +783,7 @@
                 <li>퀸 침대</li><li>TV</li><li>에어컨</li><li>인덕션</li><li>전자레인지</li><li>냉장고</li><li>전기밥솥</li><li>전기포트</li><li>조리도구·식기·와인잔</li><li>샴푸·트리트먼트·바디워시</li><li>수건·핸드타올</li><li>Wi-Fi</li>
               </ul>
               <div class="room-cta">
-                <button class="btn btn-primary" type="button" data-room-select="C2">객실 C2로 예약 문의</button>
-                <a class="btn btn-outline" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520920" target="_blank" rel="noopener">네이버 예약 ↗</a>
+                <a class="btn btn-primary" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520920" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
               </div>
               <p class="room-note">기준 인원 초과 시 추가요금 없음 · 침구 추가 1세트 20,000원 · 요금은 시즌·프로모션에 따라 달라질 수 있습니다.</p>
             </div>
@@ -877,8 +826,7 @@
                 <li>퀸 침대 2</li><li>아일랜드 조리대</li><li>4인용 테이블</li><li>인덕션</li><li>전자레인지</li><li>냉장고</li><li>전기밥솥</li><li>전기포트</li><li>조리도구·식기·와인잔</li><li>샴푸·트리트먼트·바디워시</li><li>수건·핸드타올·극세사 타올</li><li>Wi-Fi</li>
               </ul>
               <div class="room-cta">
-                <button class="btn btn-primary" type="button" data-room-select="F">객실 F로 예약 문의</button>
-                <a class="btn btn-outline" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520864" target="_blank" rel="noopener">네이버 예약 ↗</a>
+                <a class="btn btn-primary" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520864" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
               </div>
               <p class="room-note">기준 인원 초과 시 추가요금 없음 · 침구 추가 1세트 20,000원 · 야외 자쿠지는 상온수(자연 수온) 무료이며 입실 1일 전까지 신청해 주세요.</p>
             </div>
@@ -922,8 +870,7 @@
                 <li>퀸 침대 2</li><li>욕실 2</li><li>TV</li><li>에어컨</li><li>인덕션</li><li>전자레인지</li><li>냉장고</li><li>전기밥솥</li><li>전기포트</li><li>조리도구·식기·와인잔</li><li>샴푸·트리트먼트·바디워시</li><li>Wi-Fi</li>
               </ul>
               <div class="room-cta">
-                <button class="btn btn-primary" type="button" data-room-select="S">객실 S로 예약 문의</button>
-                <a class="btn btn-outline" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520930" target="_blank" rel="noopener">네이버 예약 ↗</a>
+                <a class="btn btn-primary" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520930" target="_blank" rel="noopener noreferrer">네이버 예약하기 ↗</a>
               </div>
               <p class="room-note">기준 인원 초과 시 추가요금 없음 · 침구 추가 1세트 20,000원 · 요금은 시즌·프로모션에 따라 달라질 수 있습니다.</p>
             </div>
@@ -931,8 +878,8 @@
         </div>
 
         <div class="rooms-foot reveal">
-          <p>※ 객실 사진과 정보는 네이버 예약·플레이스·블로그에 공개된 공식 자료를 바탕으로 정리했습니다. 요금은 2026년 12월 네이버 예약 기준이며, 실제 예약 가능 여부와 최종 요금은 문의 후 확인됩니다.</p>
-          <a class="btn btn-outline btn-sm" href="#reserve">예약 문의 폼으로 이동 ↓</a>
+          <p>※ 객실 사진과 정보는 네이버 예약·플레이스·블로그에 공개된 공식 자료를 바탕으로 정리했습니다. 요금은 2026년 12월 네이버 예약 기준이며, 실제 예약 가능 여부와 최종 요금은 네이버 예약에서 확인하실 수 있습니다.</p>
+          <a class="btn btn-outline btn-sm" href="#reserve">네이버 예약 바로가기 ↓</a>
         </div>
       </div>
     </section>
@@ -1065,7 +1012,7 @@
               <h3>제주특별자치도 서귀포시<br>대정읍 일주서로 3346</h3>
               <p class="location-addr">제주특별자치도 서귀포시 대정읍 무릉리 3551-8 · 대표 전화 0507-1361-3346</p>
               <div class="location-actions">
-                <a class="btn btn-light btn-sm" href="https://naver.me/5t7so3ex" target="_blank" rel="noopener">네이버 플레이스에서 보기 ↗</a>
+                <a class="btn btn-light btn-sm" href="https://naver.me/5t7so3ex" target="_blank" rel="noopener noreferrer">네이버 플레이스에서 보기 ↗</a>
                 <a class="btn btn-ghost-light btn-sm" href="tel:0507-1361-3346">전화 걸기</a>
               </div>
             </div>
@@ -1099,157 +1046,64 @@
       </div>
     </section>
 
-    <!-- Reservation inquiry -->
+    <!-- Reservation -->
     <section class="section reserve" id="reserve" aria-labelledby="reserve-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">Reservation Inquiry</p>
-          <h2 class="section-title" id="reserve-title">예약 문의하기</h2>
-          <p class="section-lead">원하는 날짜와 객실, 인원을 선택해 주세요. 아래에서 문의 내용이 자동으로 정리되면, <strong>네이버 톡톡 · 카카오톡 · 전화</strong>로 바로 보내실 수 있습니다.</p>
+          <p class="eyebrow">Reservation · 네이버 예약</p>
+          <h2 class="section-title" id="reserve-title">네이버 예약 바로가기</h2>
+          <p class="section-lead">실시간 객실 현황 확인부터 결제, 예약 알림톡까지 <strong>네이버 예약</strong>에서 바로 처리됩니다. 원하는 객실을 선택해 예약하시거나, 궁금한 점은 아래 <strong>네이버 톡톡</strong> 또는 <strong>전화</strong>로 문의해 주세요.</p>
         </div>
 
         <div class="reserve-card reveal">
-          <div class="reserve-form-wrap">
-            <div class="form-intro">
-              <p class="eyebrow">Inquiry Form</p>
-              <h3>예약 문의 내용 만들기</h3>
-              <p>이 페이지에서 바로 예약이 확정되지는 않습니다. 사장님이 빈 객실과 최종 요금을 확인한 뒤 예약이 확정됩니다.</p>
+          <div class="reserve-main">
+            <p class="eyebrow">Naver Booking</p>
+            <h3>더 하이브 인 제주<br>네이버 예약하기</h3>
+            <p class="reserve-desc">네이버 예약 페이지에서 실시간 빈 객실과 요금을 확인하고, 결제와 예약 알림톡까지 한 번에 처리하실 수 있습니다.</p>
+            <div class="reserve-main-cta">
+              <a class="btn btn-light" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>
+                네이버 예약하기 ↗
+              </a>
             </div>
-
-            <form id="inquiryForm" novalidate>
-              <div class="form-grid">
-                <div class="field">
-                  <label for="checkin">체크인 날짜 <span class="req" aria-hidden="true">*</span></label>
-                  <input type="date" id="checkin" name="checkin" required aria-describedby="checkinHint">
-                  <span class="field-hint" id="checkinHint">입실 15:00부터 · 오늘 날짜 이후 선택</span>
-                </div>
-                <div class="field">
-                  <label for="checkout">체크아웃 날짜 <span class="req" aria-hidden="true">*</span></label>
-                  <input type="date" id="checkout" name="checkout" required aria-describedby="checkoutHint">
-                  <span class="field-hint" id="checkoutHint">퇴실 11:00까지</span>
-                </div>
-
-                <div class="field full">
-                  <label for="roomSelect">객실 선택 <span class="req" aria-hidden="true">*</span></label>
-                  <select id="roomSelect" name="room" required>
-                    <option value="" selected>객실을 선택해 주세요</option>
-                    <option value="recommend">추천 요청 — 인원에 맞는 객실을 추천해 주세요</option>
-                    <option value="C1">객실 C1 · 2층 · 실내 자쿠지 · 기준 2인 / 최대 4인 · 300,000원</option>
-                    <option value="C2">객실 C2 · 2층 · 실내 자쿠지 · 기준 2인 / 최대 4인 · 300,000원</option>
-                    <option value="F">객실 F (1층) · 야외 자쿠지 · 기준 4인 / 최대 6인 · 400,000원</option>
-                    <option value="S">객실 S · 2층 · 실내 자쿠지 · 기준 4인 / 최대 6인 · 400,000원</option>
-                  </select>
-                  <span class="field-hint">1박 기준 요금은 네이버 예약 기준이며, 시즌·프로모션에 따라 달라질 수 있습니다.</span>
-                </div>
-
-                <div class="field full">
-                  <div class="count-row">
-                    <div class="field">
-                      <label for="adults">성인 <span class="req" aria-hidden="true">*</span></label>
-                      <input type="number" id="adults" name="adults" min="1" max="12" step="1" value="2" inputmode="numeric" required>
-                    </div>
-                    <div class="field">
-                      <label for="children">아동 <small>만 2세 이상 ~ 12세 미만</small></label>
-                      <input type="number" id="children" name="children" min="0" max="10" step="1" value="0" inputmode="numeric">
-                    </div>
-                  </div>
-                  <span class="field-hint">기준 인원 초과 시 최대 인원까지 추가요금은 없습니다. 유아 동반은 요청사항에 적어 주세요.</span>
-                </div>
-
-                <div class="field">
-                  <label for="guestName">성함 <span class="req" aria-hidden="true">*</span></label>
-                  <input type="text" id="guestName" name="guestName" autocomplete="name" placeholder="예) 홍길동" required>
-                </div>
-                <div class="field">
-                  <label for="guestPhone">연락처 <span class="req" aria-hidden="true">*</span></label>
-                  <input type="tel" id="guestPhone" name="guestPhone" autocomplete="tel" inputmode="tel" placeholder="예) 010-1234-5678" required>
-                </div>
-
-                <div class="field full">
-                  <span class="label" id="requestsLabel">요청사항 <small>선택 — 아래 항목을 누르면 자동으로 추가됩니다</small></span>
-                  <div class="chips" role="group" aria-labelledby="requestsLabel">
-                    <button class="chip" type="button" data-request="침구 추가 1세트 (20,000원)">침구 추가 1세트 (20,000원)</button>
-                    <button class="chip" type="button" data-request="자쿠지 사용 희망 (입실 1일 전까지 신청)">자쿠지 사용</button>
-                    <button class="chip" type="button" data-request="얼리 체크인 / 레이트 체크아웃 문의">얼리 체크인 / 레이트 체크아웃</button>
-                    <button class="chip" type="button" data-request="기념일 준비 부탁드립니다">기념일 준비</button>
-                    <button class="chip" type="button" data-request="유아 동반 예정입니다">유아 동반</button>
-                    <button class="chip" type="button" data-request="입실 예상 시간: ">입실 예상 시간</button>
-                  </div>
-                  <textarea id="requests" name="requests" placeholder="예) 침구 추가 1세트 (20,000원), 입실 예상 시간 오후 4시, 자쿠지 사용 희망 등" aria-describedby="requestsHint"></textarea>
-                  <span class="field-hint" id="requestsHint">침구 추가는 1세트당 20,000원이 발생합니다. 자쿠지 이용은 입실 1일 전까지 신청해 주세요. (물 준비에 약 4~5시간 소요)</span>
-                </div>
-              </div>
-
-              <div class="estimate" id="estimateBox" aria-live="polite">
-                <div class="est-head"><span>예상 숙박 요금 (참고용)</span><span id="estNights"></span></div>
-                <div class="est-main" id="estMain">객실과 날짜를 선택하시면 예상 요금을 안내해 드립니다.</div>
-                <div class="est-break" id="estBreak"></div>
-                <p class="est-note">2박 이상 예약 시 10% 할인이 적용된 참고 금액입니다. 전 객실 5만원 할인 쿠폰은 네이버 예약에서 연박 할인과 중복 적용 가능하며, 실제 요금은 시즌·객실 상황에 따라 달라질 수 있습니다.</p>
-              </div>
-
-              <div class="form-error" id="formError" role="alert" hidden></div>
-
-              <div class="form-actions">
-                <button class="btn btn-primary" type="submit" id="submitBtn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>
-                  예약 문의 내용 만들기
-                </button>
-                <button class="btn btn-outline" type="button" id="resetBtn">입력 초기화</button>
-              </div>
-              <p class="form-privacy">입력하신 내용은 이 페이지 안에서만 문의 문구로 정리되며, 어디에도 자동 전송·저장되지 않습니다.</p>
-            </form>
-
-            <div class="result" id="result" hidden aria-live="polite">
-              <div class="result-head">
-                <h4><span class="ok-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>예약 문의 내용이 준비되었습니다</h4>
-                <span class="result-sub">아래 내용을 복사해 톡톡·카카오톡으로 보내거나, 전화로 말씀해 주세요.</span>
-              </div>
-
-              <label class="sr-only" for="inquiryMessage">생성된 예약 문의 내용</label>
-              <textarea class="inquiry-box" id="inquiryMessage" readonly spellcheck="false"></textarea>
-
-              <div class="result-actions">
-                <button class="btn btn-primary btn-sm" type="button" id="copyBtn">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
-                  <span id="copyBtnLabel">내용 복사</span>
-                </button>
-                <button class="btn btn-outline btn-sm" type="button" id="selectBtn">전체 선택</button>
-                <a class="btn btn-sage btn-sm" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener">네이버 톡톡 열기 ↗</a>
-                <a class="btn btn-outline btn-sm" href="tel:0507-1361-3346">전화 0507-1361-3346</a>
-                <a class="btn btn-outline btn-sm" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener">네이버 예약 ↗</a>
-              </div>
-              <p class="copy-hint" id="copyHint" role="status" aria-live="polite"></p>
-
-              <div class="kakao-line">
-                <span>카카오톡 문의 ID</span>
-                <span class="kakao-id" id="kakaoId">jeju_hive</span>
-                <button class="btn btn-kakao btn-sm" type="button" id="copyKakaoBtn">카카오톡 ID 복사</button>
-                <span style="color:var(--muted); font-size:12px">카카오톡 앱에서 <strong>jeju_hive</strong>를 검색해 문의 내용을 붙여넣어 주세요.</span>
-              </div>
-
-              <p class="result-notice">
-                <strong>꼭 확인해 주세요.</strong> 홈페이지의 문의 내용은 자동으로 전송되지 않습니다. 위 내용을 복사해 <strong>네이버 톡톡(talk.naver.com/w0m7ql4)</strong> 또는 <strong>카카오톡(jeju_hive)</strong> 대화창에 붙여넣어 보내주시거나 <strong>0507-1361-3346</strong>으로 전화 문의해 주세요. 이 페이지는 네이버 예약과 실시간으로 연동되지 않으므로, <strong>사장님이 빈 객실과 최종 요금을 확인한 뒤 예약이 확정</strong>됩니다.
-              </p>
-            </div>
+            <ul class="reserve-perks" aria-label="네이버 예약 할인 안내">
+              <li><strong>전 객실 5만 원 할인 쿠폰</strong> — 네이버 예약에서 적용</li>
+              <li><strong>2박 이상 10% 연박 할인</strong> — 5만 원 할인 쿠폰과 중복 적용 가능</li>
+            </ul>
           </div>
 
-          <aside class="reserve-aside" aria-label="예약 문의 안내">
-            <div>
-              <p class="eyebrow" style="color:var(--sage-2)">How it works</p>
-              <h3 style="margin-top:12px">예약은 이렇게<br>진행됩니다</h3>
+          <div class="reserve-side">
+            <p class="eyebrow">Room Booking</p>
+            <h3>객실별 네이버 예약</h3>
+            <div class="reserve-room-grid">
+              <a class="reserve-room" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520886" target="_blank" rel="noopener noreferrer">
+                <span class="rr-top"><span class="rr-code">객실 C1</span><span class="rr-go">예약하기 ↗</span></span>
+                <span class="rr-type">2층 · 실내 자쿠지 · 기준 2인 / 최대 4인</span>
+                <span class="rr-price">300,000원~<small>1박 기준</small></span>
+              </a>
+              <a class="reserve-room" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520920" target="_blank" rel="noopener noreferrer">
+                <span class="rr-top"><span class="rr-code">객실 C2</span><span class="rr-go">예약하기 ↗</span></span>
+                <span class="rr-type">2층 · 실내 자쿠지 · 기준 2인 / 최대 4인</span>
+                <span class="rr-price">300,000원~<small>1박 기준</small></span>
+              </a>
+              <a class="reserve-room" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520864" target="_blank" rel="noopener noreferrer">
+                <span class="rr-top"><span class="rr-code">객실 F (1층)</span><span class="rr-go">예약하기 ↗</span></span>
+                <span class="rr-type">1층 · 야외 자쿠지 · 기준 4인 / 최대 6인</span>
+                <span class="rr-price">400,000원~<small>1박 기준</small></span>
+              </a>
+              <a class="reserve-room" href="https://m.booking.naver.com/booking/3/bizes/1617078/items/7520930" target="_blank" rel="noopener noreferrer">
+                <span class="rr-top"><span class="rr-code">객실 S</span><span class="rr-go">예약하기 ↗</span></span>
+                <span class="rr-type">2층 · 실내 자쿠지 · 기준 4인 / 최대 6인</span>
+                <span class="rr-price">400,000원~<small>1박 기준</small></span>
+              </a>
             </div>
-            <ol class="aside-steps">
-              <li><div><strong>문의 내용 만들기</strong>날짜·객실·인원을 선택하고 아래 버튼을 누르면 문의 문구가 정리됩니다.</div></li>
-              <li><div><strong>톡톡 · 카카오톡 · 전화로 전달</strong>정리된 내용을 복사해 보내주시면 확인이 빠릅니다.</div></li>
-              <li><div><strong>빈 객실·요금 확인</strong>사장님이 예약 가능 여부와 최종 요금(연박 할인·쿠폰 포함)을 확인합니다.</div></li>
-              <li><div><strong>예약 확정</strong>확정 안내를 받으시면 예약이 완료됩니다.</div></li>
-            </ol>
-            <div class="aside-contact">
-              <a class="btn btn-light btn-block" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener">네이버 톡톡으로 바로 문의 ↗</a>
-              <a class="btn btn-ghost-light btn-block" href="tel:0507-1361-3346">전화 0507-1361-3346</a>
+            <div class="reserve-contact">
+              <p>예약 전 궁금한 점은 편하게 문의해 주세요. <span>네이버 톡톡 · 전화 상담 가능</span></p>
+              <a class="btn btn-outline btn-sm" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener noreferrer">네이버 톡톡 문의 ↗</a>
+              <a class="btn btn-outline btn-sm" href="tel:0507-1361-3346">전화 0507-1361-3346</a>
             </div>
-            <p class="aside-note">이 홈페이지는 실시간 예약 확정 페이지가 아니며, 네이버 예약과 재고가 자동 연동되지 않습니다. 실시간 빈 객실 확인은 <a href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener">네이버 예약</a>에서도 가능합니다.</p>
-          </aside>
+            <p class="reserve-note">※ 1박 요금은 2026년 12월 네이버 예약 기준이며, 실제 객실 현황과 최종 요금은 네이버 예약에서 확인해 주세요.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -1269,7 +1123,7 @@
           <h4>Contact</h4>
           <ul class="footer-list">
             <li><span>전화</span><a href="tel:0507-1361-3346">0507-1361-3346</a></li>
-            <li><span>톡톡</span><a href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener">네이버 톡톡 문의</a></li>
+            <li><span>톡톡</span><a href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener noreferrer">네이버 톡톡 문의</a></li>
             <li><span>카톡</span>jeju_hive</li>
             <li><span>주소</span>제주특별자치도 서귀포시 대정읍 일주서로 3346</li>
           </ul>
@@ -1283,18 +1137,18 @@
             <li><a href="#jacuzzi">프라이빗 자쿠지</a></li>
             <li><a href="#gallery">갤러리</a></li>
             <li><a href="#info">오시는 길 · 이용 안내</a></li>
-            <li><a href="#reserve">예약 문의</a></li>
+            <li><a href="#reserve">네이버 예약</a></li>
           </ul>
         </div>
 
         <div>
           <h4>Official Channels</h4>
           <ul class="footer-list">
-            <li><a href="https://naver.me/5t7so3ex" target="_blank" rel="noopener">네이버 플레이스 ↗</a></li>
-            <li><a href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener">네이버 예약 ↗</a></li>
-            <li><a href="https://blog.naver.com/jeju_hive" target="_blank" rel="noopener">네이버 블로그 ↗</a></li>
-            <li><a href="https://www.instagram.com/jeju_hive/" target="_blank" rel="noopener">인스타그램 @jeju_hive ↗</a></li>
-            <li><a href="https://www.threads.com/@jeju_hive" target="_blank" rel="noopener">스레드 @jeju_hive ↗</a></li>
+            <li><a href="https://naver.me/5t7so3ex" target="_blank" rel="noopener noreferrer">네이버 플레이스 ↗</a></li>
+            <li><a href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">네이버 예약 ↗</a></li>
+            <li><a href="https://blog.naver.com/jeju_hive" target="_blank" rel="noopener noreferrer">네이버 블로그 ↗</a></li>
+            <li><a href="https://www.instagram.com/jeju_hive/" target="_blank" rel="noopener noreferrer">인스타그램 @jeju_hive ↗</a></li>
+            <li><a href="https://www.threads.com/@jeju_hive" target="_blank" rel="noopener noreferrer">스레드 @jeju_hive ↗</a></li>
           </ul>
         </div>
       </div>
@@ -1307,8 +1161,8 @@
   </footer>
 
   <!-- Mobile sticky bar -->
-  <nav class="mobile-bar" aria-label="빠른 문의">
-    <a class="m-talk" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener">
+  <nav class="mobile-bar" aria-label="빠른 예약·문의">
+    <a class="m-talk" href="https://talk.naver.com/w0m7ql4" target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.8A8 8 0 1 1 21 12z"/></svg>
       톡톡
     </a>
@@ -1316,9 +1170,9 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2.2 2A16 16 0 0 1 3 6.2 2 2 0 0 1 5 4z"/></svg>
       전화
     </a>
-    <a class="m-reserve" href="#reserve">
+    <a class="m-reserve" href="https://m.booking.naver.com/booking/3/bizes/1617078" target="_blank" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>
-      예약 문의
+      네이버 예약
     </a>
   </nav>
 
@@ -1511,355 +1365,6 @@
           openLightbox(data, active < 0 ? 0 : active);
         });
       });
-
-      /* ---------- room select from room cards ---------- */
-      var roomSelect = $('#roomSelect');
-      $$('[data-room-select]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          roomSelect.value = btn.getAttribute('data-room-select');
-          updateEstimate();
-          document.getElementById('reserve').scrollIntoView({ behavior: 'smooth', block: 'start' });
-          setTimeout(function () { roomSelect.focus({ preventScroll: true }); }, 550);
-        });
-      });
-
-      /* ---------- reservation form ---------- */
-      var form = $('#inquiryForm');
-      var checkinInput = $('#checkin');
-      var checkoutInput = $('#checkout');
-      var adultsInput = $('#adults');
-      var childrenInput = $('#children');
-      var nameInput = $('#guestName');
-      var phoneInput = $('#guestPhone');
-      var requestsInput = $('#requests');
-      var errorBox = $('#formError');
-      var resultBox = $('#result');
-      var msgBox = $('#inquiryMessage');
-      var copyHint = $('#copyHint');
-      var copyBtnLabel = $('#copyBtnLabel');
-      var copyBtn = $('#copyBtn');
-
-      var RATES = { C1: 300000, C2: 300000, F: 400000, S: 400000 };
-      var ROOM_INFO = {
-        C1: { name: '객실 C1', detail: '2층 · 실내 자쿠지 · 침실 1 · 욕실 1 / 기준 2인 · 최대 4인' },
-        C2: { name: '객실 C2', detail: '2층 · 실내 자쿠지 · 침실 1 · 욕실 1 / 기준 2인 · 최대 4인' },
-        F: { name: '객실 F (1층)', detail: '1층 · 야외 자쿠지 · 침실 2 · 욕실 1 / 기준 4인 · 최대 6인' },
-        S: { name: '객실 S', detail: '2층 · 실내 자쿠지 · 침실 2 · 욕실 2 / 기준 4인 · 최대 6인' }
-      };
-      var DAYS = ['일', '월', '화', '수', '목', '금', '토'];
-
-      function pad(n) { return String(n).padStart(2, '0'); }
-      function toYMD(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
-      function parseYMD(s) {
-        if (!s) return null;
-        var p = s.split('-');
-        if (p.length !== 3) return null;
-        var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
-        if (isNaN(d.getTime())) return null;
-        return d;
-      }
-      function todayYMD() {
-        var n = new Date();
-        return new Date(n.getFullYear(), n.getMonth(), n.getDate());
-      }
-      function addDays(d, days) {
-        var x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-        x.setDate(x.getDate() + days);
-        return x;
-      }
-      function formatKoreanDate(s) {
-        var d = parseYMD(s);
-        if (!d) return s;
-        return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + DAYS[d.getDay()] + ')';
-      }
-      function formatWon(n) { return Number(n).toLocaleString('ko-KR') + '원'; }
-      function nightsBetween(a, b) {
-        var da = parseYMD(a), db = parseYMD(b);
-        if (!da || !db) return 0;
-        return Math.round((db.getTime() - da.getTime()) / 86400000);
-      }
-
-      // date constraints
-      var today = todayYMD();
-      checkinInput.min = toYMD(today);
-      checkoutInput.min = toYMD(addDays(today, 1));
-
-      function syncDates() {
-        var ci = parseYMD(checkinInput.value);
-        if (ci) {
-          var nextDay = addDays(ci, 1);
-          checkoutInput.min = toYMD(nextDay);
-          var co = parseYMD(checkoutInput.value);
-          if (!co || co <= ci) checkoutInput.value = toYMD(nextDay);
-        }
-        updateEstimate();
-      }
-
-      function validDates() {
-        var ci = parseYMD(checkinInput.value);
-        var co = parseYMD(checkoutInput.value);
-        if (!ci || !co) return { ok: false, nights: 0 };
-        var nights = nightsBetween(checkinInput.value, checkoutInput.value);
-        return { ok: nights > 0, nights: nights, ci: ci, co: co };
-      }
-
-      function calcEstimate() {
-        var room = roomSelect.value;
-        var v = validDates();
-        if (!v.ok || !room) return null;
-        if (room === 'recommend') return { recommend: true, nights: v.nights };
-        var rate = RATES[room];
-        if (!rate) return null;
-        var subtotal = rate * v.nights;
-        var discount = v.nights >= 2 ? Math.round(subtotal * 0.1) : 0;
-        return { room: room, rate: rate, nights: v.nights, subtotal: subtotal, discount: discount, total: subtotal - discount };
-      }
-
-      function updateEstimate() {
-        var estMain = $('#estMain');
-        var estBreak = $('#estBreak');
-        var estNights = $('#estNights');
-        var v = validDates();
-        var est = calcEstimate();
-        estNights.textContent = v.ok ? (v.nights + '박') : '';
-        if (!checkinInput.value || !checkoutInput.value) {
-          estMain.textContent = '객실과 날짜를 선택하시면 예상 요금을 안내해 드립니다.';
-          estBreak.textContent = '';
-          return;
-        }
-        if (!v.ok) {
-          estMain.textContent = '체크아웃 날짜는 체크인 다음 날 이후로 선택해 주세요.';
-          estBreak.textContent = '';
-          return;
-        }
-        if (!roomSelect.value) {
-          estMain.textContent = v.nights + '박 · 객실을 선택하시면 예상 요금을 안내해 드립니다.';
-          estBreak.textContent = '';
-          return;
-        }
-        if (!est) {
-          estMain.textContent = v.nights + '박 · 객실을 선택하시면 예상 요금을 안내해 드립니다.';
-          estBreak.textContent = '';
-          return;
-        }
-        if (est.recommend) {
-          estMain.textContent = v.nights + '박 · 추천 요청 (인원에 맞는 객실과 요금을 안내해 드립니다)';
-          estBreak.textContent = '';
-          return;
-        }
-        estMain.textContent = formatWon(est.total);
-        if (est.nights >= 2) {
-          estBreak.textContent = est.nights + '박 × ' + formatWon(est.rate) + ' = ' + formatWon(est.subtotal) + ' · 2박 이상 10% 할인 -' + formatWon(est.discount);
-        } else {
-          estBreak.textContent = est.nights + '박 × ' + formatWon(est.rate) + ' · 2박 이상 예약 시 10% 할인';
-        }
-      }
-
-      checkinInput.addEventListener('change', syncDates);
-      checkoutInput.addEventListener('change', updateEstimate);
-      roomSelect.addEventListener('change', function () { clearInvalid(roomSelect); updateEstimate(); });
-      [checkinInput, checkoutInput, adultsInput, childrenInput, nameInput, phoneInput].forEach(function (el) {
-        el.addEventListener('input', function () { clearInvalid(el); });
-      });
-
-      /* quick request chips */
-      $$('.chip[data-request]').forEach(function (chip) {
-        chip.addEventListener('click', function () {
-          var text = chip.getAttribute('data-request');
-          var current = requestsInput.value.replace(/\s+$/, '');
-          var lines = current ? current.split('\n') : [];
-          var exists = lines.some(function (l) { return l.trim() === text.trim(); });
-          if (!exists) {
-            if (current) requestsInput.value = current + '\n' + text;
-            else requestsInput.value = text;
-            chip.classList.add('selected');
-          } else {
-            requestsInput.value = lines.filter(function (l) { return l.trim() !== text.trim(); }).join('\n');
-            chip.classList.remove('selected');
-          }
-          requestsInput.focus();
-          var len = requestsInput.value.length;
-          requestsInput.setSelectionRange(len, len);
-        });
-      });
-      requestsInput.addEventListener('input', function () {
-        $$('.chip[data-request]').forEach(function (chip) {
-          var text = chip.getAttribute('data-request').trim();
-          var on = requestsInput.value.split('\n').some(function (l) { return l.trim() === text; });
-          chip.classList.toggle('selected', on);
-        });
-      });
-
-      function markInvalid(el, message) {
-        el.classList.add('invalid');
-        el.setAttribute('aria-invalid', 'true');
-        errorBox.textContent = message;
-        errorBox.hidden = false;
-        if (document.activeElement !== el) el.focus({ preventScroll: false });
-      }
-      function clearInvalid(el) {
-        el.classList.remove('invalid');
-        el.removeAttribute('aria-invalid');
-      }
-      function clearErrors() {
-        errorBox.hidden = true;
-        errorBox.textContent = '';
-        [checkinInput, checkoutInput, roomSelect, adultsInput, childrenInput, nameInput, phoneInput].forEach(clearInvalid);
-      }
-
-      function buildMessage() {
-        var room = roomSelect.value;
-        var nights = nightsBetween(checkinInput.value, checkoutInput.value);
-        var adults = parseInt(adultsInput.value, 10) || 0;
-        var children = parseInt(childrenInput.value, 10) || 0;
-        var lines = [];
-        lines.push('[더 하이브 인 제주 예약 문의]');
-        lines.push('');
-        lines.push('· 성함: ' + nameInput.value.trim());
-        lines.push('· 연락처: ' + phoneInput.value.trim());
-        if (room === 'recommend') {
-          lines.push('· 객실: 추천 요청 — 인원에 맞는 객실과 요금을 안내해 주세요.');
-        } else if (ROOM_INFO[room]) {
-          lines.push('· 객실: ' + ROOM_INFO[room].name + ' (' + ROOM_INFO[room].detail + ')');
-        }
-        lines.push('· 체크인: ' + formatKoreanDate(checkinInput.value) + ' 15:00');
-        lines.push('· 체크아웃: ' + formatKoreanDate(checkoutInput.value) + ' 11:00');
-        lines.push('· 숙박: ' + nights + '박');
-        lines.push('· 인원: 성인 ' + adults + '명 · 아동 ' + children + '명');
-        var est = calcEstimate();
-        if (est && !est.recommend && est.room) {
-          var estText = formatWon(est.total) + ' (' + est.nights + '박 × ' + formatWon(est.rate);
-          if (est.discount > 0) estText += ' · 2박 이상 10% 할인 -' + formatWon(est.discount);
-          estText += ', 참고용)';
-          lines.push('· 예상 요금: ' + estText);
-        }
-        var req = requestsInput.value.trim();
-        lines.push('· 요청사항: ' + (req ? req.replace(/\n/g, ' / ') : '없음'));
-        lines.push('');
-        lines.push('예약 가능 여부와 최종 요금을 확인 부탁드립니다. 감사합니다.');
-        return lines.join('\n');
-      }
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        clearErrors();
-        var ci = parseYMD(checkinInput.value);
-        var co = parseYMD(checkoutInput.value);
-        var todayNow = todayYMD();
-        if (!ci) { markInvalid(checkinInput, '체크인 날짜를 선택해 주세요.'); return; }
-        if (ci < todayNow) { markInvalid(checkinInput, '체크인 날짜는 오늘 이후로 선택해 주세요.'); return; }
-        if (!co) { markInvalid(checkoutInput, '체크아웃 날짜를 선택해 주세요.'); return; }
-        if (co <= ci) { markInvalid(checkoutInput, '체크아웃 날짜는 체크인 다음 날 이후로 선택해 주세요.'); return; }
-        if (!roomSelect.value) { markInvalid(roomSelect, '객실을 선택해 주세요. 잘 모르시겠다면 "추천 요청"을 선택하시면 됩니다.'); return; }
-        var adults = parseInt(adultsInput.value, 10);
-        if (!adults || adults < 1) { markInvalid(adultsInput, '성인 인원을 1명 이상 선택해 주세요.'); return; }
-        var children = parseInt(childrenInput.value, 10);
-        if (isNaN(children) || children < 0) { markInvalid(childrenInput, '아동 인원을 0명 이상으로 입력해 주세요.'); return; }
-        if (!nameInput.value.trim()) { markInvalid(nameInput, '성함을 입력해 주세요.'); return; }
-        var phoneDigits = phoneInput.value.replace(/\D/g, '');
-        if (phoneDigits.length < 9 || phoneDigits.length > 11) { markInvalid(phoneInput, '연락처를 정확히 입력해 주세요. (예: 010-1234-5678)'); return; }
-
-        msgBox.value = buildMessage();
-        resultBox.hidden = false;
-        copyHint.textContent = '';
-        copyBtnLabel.textContent = '내용 복사';
-        resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        setTimeout(function () { msgBox.focus({ preventScroll: true }); msgBox.setSelectionRange(0, 0); }, 450);
-      });
-
-      $('#resetBtn').addEventListener('click', function () {
-        form.reset();
-        clearErrors();
-        adultsInput.value = 2;
-        childrenInput.value = 0;
-        resultBox.hidden = true;
-        msgBox.value = '';
-        copyHint.textContent = '';
-        $$('.chip[data-request]').forEach(function (c) { c.classList.remove('selected'); });
-        checkoutInput.min = toYMD(addDays(todayYMD(), 1));
-        updateEstimate();
-        checkinInput.focus();
-      });
-
-      /* copy helpers */
-      function legacyCopy(ta) {
-        var ok = false;
-        try {
-          ta.removeAttribute('readonly');
-          ta.focus();
-          ta.select();
-          ta.setSelectionRange(0, ta.value.length);
-          ok = document.execCommand('copy');
-        } catch (err) { ok = false; }
-        try { ta.setAttribute('readonly', ''); } catch (err) {}
-        return ok;
-      }
-      function selectText(ta) {
-        ta.focus();
-        ta.select();
-        try { ta.setSelectionRange(0, ta.value.length); } catch (err) {}
-      }
-      function copyWithFeedback(text, ta, onDone) {
-        function done(ok) { if (onDone) onDone(ok); }
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(function () { done(true); }).catch(function () {
-            var ok = legacyCopy(ta);
-            if (!ok) selectText(ta);
-            done(ok);
-          });
-        } else {
-          var ok = legacyCopy(ta);
-          if (!ok) selectText(ta);
-          done(ok);
-        }
-      }
-
-      copyBtn.addEventListener('click', function () {
-        if (!msgBox.value) return;
-        copyWithFeedback(msgBox.value, msgBox, function (ok) {
-          if (ok) {
-            copyBtnLabel.textContent = '복사되었습니다 ✓';
-            copyHint.textContent = '문의 내용이 클립보드에 복사되었습니다. 네이버 톡톡·카카오톡 대화창에 붙여넣어 보내주세요.';
-            setTimeout(function () { copyBtnLabel.textContent = '내용 복사'; }, 2600);
-          } else {
-            copyHint.textContent = '자동 복사가 제한되어 내용이 선택되었습니다. 길게 누르거나 Ctrl+C(⌘C)로 복사해 주세요.';
-          }
-        });
-      });
-
-      $('#selectBtn').addEventListener('click', function () {
-        if (!msgBox.value) return;
-        selectText(msgBox);
-        copyHint.textContent = '문의 내용 전체가 선택되었습니다. 복사(Ctrl+C / ⌘C)해 붙여넣어 주세요.';
-      });
-
-      $('#copyKakaoBtn').addEventListener('click', function () {
-        var btn = this;
-        var id = 'jeju_hive';
-        function ok() {
-          var old = btn.textContent;
-          btn.textContent = '복사됨 ✓';
-          setTimeout(function () { btn.textContent = old; }, 2200);
-        }
-        function fallback() {
-          var tmp = document.createElement('textarea');
-          tmp.value = id;
-          tmp.setAttribute('readonly', '');
-          tmp.style.position = 'fixed';
-          tmp.style.top = '-1000px';
-          document.body.appendChild(tmp);
-          tmp.select();
-          var success = false;
-          try { success = document.execCommand('copy'); } catch (e) {}
-          document.body.removeChild(tmp);
-          if (success) ok(); else window.prompt('카카오톡 ID를 복사해 주세요:', id);
-        }
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(id).then(ok).catch(fallback);
-        } else fallback();
-      });
-
-      updateEstimate();
     })();
   </script>
 </body>
